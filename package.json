@@ -1,0 +1,13 @@
+{
+  "name": "bot-teste-instancia",
+  "version": "1.0.0",
+  "description": "Bot para validação do sistema de hospedagem",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
